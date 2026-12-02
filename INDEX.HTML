@@ -214,6 +214,53 @@
         .concept-img:hover { filter: grayscale(0%); }
         .concept-small { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 
+        /* Estilos para las dos ventanas de Wellness */
+        .wellness-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+
+        .wellness-card {
+            background: var(--bg-secondary);
+            padding: 45px 35px;
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid var(--gold);
+            text-align: center;
+            position: relative;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .wellness-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+            border-color: var(--gold);
+        }
+
+        .wellness-card .duration-tag {
+            display: inline-block;
+            font-size: 0.75em;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+
+        .wellness-card h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.9em;
+            color: var(--gold-light);
+            margin-bottom: 18px;
+            font-style: italic;
+        }
+
+        .wellness-card p {
+            font-size: 0.98em;
+            color: var(--gray);
+            line-height: 1.8;
+        }
+
         .casino-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -451,7 +498,7 @@
         @media (max-width: 768px) {
             header h1 { font-size: 2.5em; }
             header h2 { font-size: 1.2em; }
-            .concept-grid, .concept-small, .casino-grid { grid-template-columns: 1fr; }
+            .concept-grid, .concept-small, .casino-grid, .wellness-grid { grid-template-columns: 1fr; }
             .funnel-step { flex-direction: column; align-items: flex-start; gap: 10px; width: 100% !important; }
             nav { padding: 15px 20px; }
             .inspiring-letter, .investment-box { padding: 30px; }
@@ -462,7 +509,6 @@
             .membership-links { flex-direction: column; gap: 15px; }
             .membership-link { width: 100%; justify-content: center; }
         }
-
     </style>
 </head>
 <body>
@@ -544,21 +590,68 @@
         </div>
 
         <!-- Sección: Wellness & Longevity Sanctuary / Destination Health Resort -->
-        <h2 class="section-title" data-es="Wellness & Longevity Sanctuary / Destination Health Resort" data-en="Wellness & Longevity Sanctuary / Destination Health Resort" data-ru="Центр здоровья и долголетия / Курорт, специализирующийся на оздоровлении" data-zh="身心康养与长寿胜地 / 目的地型健康度假村">Wellness & Longevity Sanctuary / Destination Health Resort</h2>
+        <h2 class="section-title" 
+            data-es="Wellness & Longevity Sanctuary / Destination Health Resort" 
+            data-en="Wellness & Longevity Sanctuary / Destination Health Resort" 
+            data-ru="Центр здоровья и долголетия / Курорт, специализирующийся на оздоровлении" 
+            data-zh="身心康养与长寿胜地 / 目的地型健康度假村">
+            Wellness & Longevity Sanctuary / Destination Health Resort
+        </h2>
         <div class="divider"></div>
-        <p class="intro-text" data-es="centro opera con alojamiento, gastronomía funcional, retiro y programas de varios días o semanas." data-en="The center operates with lodging, functional gastronomy, retreats, and programs lasting several days or weeks." data-ru="Центр предлагает размещение, функциональное питание, ретриты, а также программы продолжительностью от нескольких дней до нескольких недель." data-zh="该中心提供住宿、特色餐饮及静修活动，并设有持续数天或数周的各类项目.">
-            El epicentro del entretenimiento de alto nivel. Un espacio de máxima confidencialidad que albergará dos torneos internacionales de poker exclusivos para miembros.
+
+        <p class="intro-text" 
+           data-es="El centro opera con alojamiento privado, gastronomía funcional de precisión, retiros personalizados y programas clínicos diseñados a medida." 
+           data-en="The center operates with private lodging, precision functional gastronomy, personalized retreats, and bespoke clinical programs." 
+           data-ru="Центр предлагает приватное размещение, высокоточное функциональное питание, индивидуальные ретриты и персонализированные оздоровительные программы." 
+           data-zh="该中心提供私密住宿、精准功能性餐饮、个性化静修活动以及量身定制的健康管理项目。">
+            El centro opera con alojamiento privado, gastronomía funcional de precisión, retiros personalizados y programas clínicos diseñados a medida.
         </p>
         
         <div class="wellness-grid">
+            <!-- Ventana 1: Tratamiento de Corta Duración -->
             <div class="wellness-card">
-                <h4 data-es="Programas Intensivos" data-en="Intensive programs" data-ru="Интенсивные программы" data-zh="强化课程">Programas intensivos</h4>
-                <p data-es="Orientados a alta rotación, ejecutivos y recuperación rápida.." data-en="Focused on high turnover, executive-level roles, and rapid recovery.." data-ru="
-С акцентом на высокую текучесть кадров, руководящие должности и быстрое восстановление." data-zh="侧重于高流动率岗位、高管级职位以及快速恢复">Orientados a alta rotación, ejecutivos y recuperación rápida.</p>
+                <span class="duration-tag" 
+                      data-es="3 a 7 Días · Reset Ejecutivo" 
+                      data-en="3 to 7 Days · Executive Reset" 
+                      data-ru="3–7 дней · Перезагрузка" 
+                      data-zh="3至7天 · 高效焕活">
+                    3 a 7 Días · Reset Ejecutivo
+                </span>
+                <h4 data-es="Tratamiento de Corta Duración" 
+                    data-en="Short-Duration Treatment" 
+                    data-ru="Краткосрочная программа лечения" 
+                    data-zh="短期疗愈方案">
+                    Tratamiento de Corta Duración
+                </h4>
+                <p data-es="Programas intensivos orientados a perfiles de alta exigencia ejecutiva, descompresión neurosensorial, optimización energética y recuperación física rápida." 
+                   data-en="Intensive programs designed for high-demand executive profiles, neurosensory decompression, energy optimization, and rapid physical recovery." 
+                   data-ru="Интенсивные программы, ориентированные на руководителей с высокой нагрузкой, нейросенсорную разгрузку, восстановление энергии и быструю физическую реабилитацию." 
+                   data-zh="专为高强度高管人群设计的强化方案，聚焦神经感官减压、能量优化与快速体能恢复。">
+                    Programas intensivos orientados a perfiles de alta exigencia ejecutiva, descompresión neurosensorial, optimización energética y recuperación física rápida.
+                </p>
             </div>
+
+            <!-- Ventana 2: Tratamiento de Gran Duración -->
             <div class="wellness-card">
-                <h4 data-es="Curas Residenciales de Larga Estancia" data-en="Long-Term Residential Care" data-ru="Долгосрочное стационарное обслуживание" data-zh="长期居住式护理">Curas Residenciales de Larga Estancia</h4>
-                <p data-es="Requiere estancia residencial prolongada porque los procesos metabólicos, celulares y de reeducación biológica necesitan al menos dos semanas para consolidarse." data-en="A prolonged residential stay is required because metabolic, cellular, and biological re-education processes need at least two weeks to become established." data-ru="Необходимо длительное пребывание в стационаре, поскольку для закрепления процессов метаболической, клеточной и биологической перестройки требуется не менее двух недель." data-zh="需要进行较长时间的驻留，因为代谢、细胞及生物学层面的“再教育”过程至少需要两周时间才能建立起来。">Requiere estancia residencial prolongada porque los procesos metabólicos, celulares y de reeducación biológica necesitan al menos dos semanas para consolidarse..</p>
+                <span class="duration-tag" 
+                      data-es="14 a 28 Días · Inmersión Clínica" 
+                      data-en="14 to 28 Days · Clinical Immersion" 
+                      data-ru="14–28 дней · Глубокое погружение" 
+                      data-zh="14至28天 · 深度驻留调理">
+                    14 a 28 Días · Inmersión Clínica
+                </span>
+                <h4 data-es="Tratamiento de Gran Duración" 
+                    data-en="Long-Duration Treatment" 
+                    data-ru="Длительная программа лечения" 
+                    data-zh="长期深度疗愈方案">
+                    Tratamiento de Gran Duración
+                </h4>
+                <p data-es="Curas residenciales prolongadas diseñadas para la regeneración profunda: los procesos metabólicos, celulares y de reeducación biológica requieren un mínimo de dos semanas para consolidarse." 
+                   data-en="Prolonged residential cures designed for deep regeneration: metabolic, cellular, and biological re-education processes require at least two weeks to consolidate." 
+                   data-ru="Длительные стационарные курсы, направленные на глубокую регенерацию: метаболические, клеточные процессы и биологическая перестройка требуют не менее двух недель для закрепления результата." 
+                   data-zh="专为深度再生设计的长期驻留疗养方案：代谢、细胞修复及生物学“再教育”过程至少需要两周时间方能稳固见效。">
+                    Curas residenciales prolongadas diseñadas para la regeneración profunda: los procesos metabólicos, celulares y de reeducación biológica requieren un mínimo de dos semanas para consolidarse.
+                </p>
             </div>
         </div>
 
@@ -600,201 +693,124 @@
             </div>
         </div>
 
-        <!-- Embudo (Actualizado a 5,000) -->
-        <h2 class="section-title" data-es="El Proceso de Admisión" data-en="The Admission Process" data-ru="Процесс приема" data-zh="录取过程">El Proceso de Admisión</h2>
+        <!-- El Embudo de Selección -->
+        <h2 class="section-title" data-es="Proceso de Selección" data-en="Selection Process" data-ru="Процесс отбора" data-zh="甄选流程">Proceso de Selección</h2>
         <div class="divider"></div>
 
         <div class="selection-funnel">
             <div class="funnel-step">
                 <div class="left">
-                    <div class="number">5,000</div>
-                    <div>
-                        <div class="data" data-es="Membresías Globales" data-en="Global Memberships" data-ru="Глобальные членства" data-zh="全球会员">Membresías Globales</div>
-                    </div>
+                    <span class="number">5.000</span>
+                    <span class="data" data-es="Invitaciones Globales" data-en="Global Invitations" data-ru="Глобальных приглашений" data-zh="全球邀请名额">Invitaciones Globales</span>
                 </div>
-                <div class="stage">Fase 1</div>
+                <span class="stage" data-es="Acceso al Santuario" data-en="Sanctuary Access" data-ru="Доступ в святилище" data-zh="圣殿准入">Acceso al Santuario</span>
             </div>
             <div class="funnel-step">
                 <div class="left">
-                    <div class="number">500</div>
-                    <div>
-                        <div class="data" data-es="Posibles Compradores" data-en="Potential Buyers" data-ru="Потенциальные покупатели" data-zh="潜在买家">Posibles Compradores</div>
-                    </div>
+                    <span class="number">500</span>
+                    <span class="data" data-es="Pre-seleccionados" data-en="Pre-selected Candidates" data-ru="Предварительно отобранных" data-zh="预选候选人">Pre-seleccionados</span>
                 </div>
-                <div class="stage">Fase 2</div>
+                <span class="stage" data-es="Compliance y Auditoría" data-en="Compliance & Audit" data-ru="Комплаенс и аудит" data-zh="合规与审查">Compliance y Auditoría</span>
             </div>
             <div class="funnel-step">
                 <div class="left">
-                    <div class="number">50</div>
-                    <div>
-                        <div class="data" data-es="Familias Fundadoras" data-en="Founding Families" data-ru="Учредители" data-zh="创始家族">Familias Fundadoras</div>
-                    </div>
+                    <span class="number">50</span>
+                    <span class="data" data-es="Custodios Fundadores" data-en="Founding Custodians" data-ru="Хранителей-основателей" data-zh="创始守护者">Custodios Fundadores</span>
                 </div>
-                <div class="stage">Fase 3</div>
+                <span class="stage" data-es="Derecho de Propiedad" data-en="Right of Ownership" data-ru="Право владения" data-zh="永久托管权">Derecho de Propiedad</span>
             </div>
         </div>
 
-        <!-- Video y Arquitectura -->
-        <h2 class="section-title" data-es="La Villa Fundacional" data-en="The Foundational Villa" data-ru="Фундаментальная Вилла" data-zh="基础别墅">La Villa Fundacional</h2>
-        <p class="section-subtitle" data-es="Diseño y decoración a cargo de Denniston (J.M. Gathy), la legendaria firma detrás de la estética de Aman." data-en="Design and interior decoration by Denniston (J.M. Gathy), the legendary firm behind Aman's aesthetic." data-ru="Дизайн и интерьер от Denniston (Дж.М. Гати), легендарного бюро, создавшего эстетику Aman." data-zh="设计与室内装饰由Denniston (J.M. Gathy)负责，这是打造安缦美学的传奇公司。">Diseño y decoración a cargo de Denniston (J.M. Gathy), la legendaria firma detrás de la estética de Aman.</p>
+        <!-- Arquitectura y Territorio -->
+        <h2 class="section-title" data-es="Arquitectura y Territorio" data-en="Architecture & Territory" data-ru="Архитектура и территория" data-zh="建筑与领地">Arquitectura y Territorio</h2>
         <div class="divider"></div>
 
         <div class="video-container">
-            <video controls poster="images/foto2.png">
-                <source src="video/newvillaporcada.mp4" type="video/mp4">
-                Your browser does not support the video tag.
+            <video controls poster="images/foto1.jpg">
+                <source src="video/aereo.mp4" type="video/mp4">
             </video>
         </div>
 
         <div class="architecture-section">
-            <img src="images/foto2.png" alt="Villa Sostenible" class="arch-img">
-            <img src="images/foto5.png" alt="Suelo Epoxy" class="arch-img">
-            <img src="images/foto9.jpg" alt="Villa Flotante" class="arch-img">
+            <img src="images/foto2.jpg" alt="Arquitectura Integrada" class="arch-img">
+            <img src="images/foto3.jpg" alt="Villas Privadas" class="arch-img">
+            <img src="images/foto4.jpg" alt="Entorno Natural" class="arch-img">
         </div>
 
-        <!-- Rentabilidad y Membresía -->
-        <h2 class="section-title" data-es="El Acuerdo de Propiedad" data-en="The Ownership Agreement" data-ru="Соглашение о собственности" data-zh="所有权协议">El Acuerdo de Propiedad</h2>
+        <!-- Inversión y Membresía -->
+        <h2 class="section-title" data-es="Membresía y Custodia" data-en="Membership & Custody" data-ru="Членство и хранение" data-zh="会籍与托管">Membresía y Custodia</h2>
         <div class="divider"></div>
-        
-        <div class="investment-box">
-            <img src="images/mem1.png" alt="Membresia Porcada">
 
-            <!-- Enlaces Membresía: Campaña Comercial -->
-            <div class="membership-links">
-                <a href="https://camemporc.netlify.app/" target="_blank" rel="noopener" class="membership-link" data-es="Campaña Comercial" data-en="Commercial Campaign" data-ru="Коммерческая кампания" data-zh="商业推广活动">Campaña Comercial</a>
-            </div>
+        <div class="investment-box">
+            <img src="images/ecoresort.png" alt="Sello Oficial Ecoresort La Porcada">
             
             <div class="price-block">
-                <h3 class="block-title" data-es="Acceso al Club Privado" data-en="Private Club Access" data-ru="Доступ в закрытый клуб" data-zh="私人俱乐部访问">Acceso al Club Privado</h3>
+                <h3 class="block-title" data-es="Custodia de Villa Privada" data-en="Private Villa Custody" data-ru="Хранение частной виллы" data-zh="私人别墅托管">Custodia de Villa Privada</h3>
                 <div class="investment-grid">
                     <div class="invest-item">
-                        <strong>$250K</strong>
-                        <span data-es="Inscripción Inicial" data-en="Initial Entry Fee" data-ru="Вступительный взнос" data-zh="初始注册费">Inscripción Inicial</span>
+                        <strong>50</strong>
+                        <span data-es="Villas Exclusivas" data-en="Exclusive Villas" data-ru="Эксклюзивных вилл" data-zh="尊享别墅">Villas Exclusivas</span>
                     </div>
                     <div class="invest-item">
-                        <strong>$50K</strong>
-                        <span data-es="Mantenimiento Anual" data-en="Annual Maintenance" data-ru="Годовое обслуживание" data-zh="年度维护费">Mantenimiento Anual</span>
+                        <strong>100%</strong>
+                        <span data-es="Autosuficiencia Energética" data-en="Energy Self-Sufficiency" data-ru="Энергетическая автономность" data-zh="能源自给自足">Autosuficiencia Energética</span>
                     </div>
                 </div>
-                <p class="block-desc" data-es="Permite el acceso a la isla, hospedaje en el ecoresort y descuentos en servicios, aplicando las tarifas vigentes de cada temporada." data-en="Grants access to the island, ecoresort accommodation, and service discounts, subject to current seasonal rates." data-ru="Предоставляет доступ к острову, проживанию в эко-резорте и скидкам на услуги по текущим сезонным тарифам." data-zh="允许进入岛屿，入住生态度假村并享受服务折扣，需遵守当前季节性费率。">
-                    Permite el acceso a la isla, hospedaje en el ecoresort y descuentos en servicios, aplicando las tarifas vigentes de cada temporada.
+                <p class="block-desc" data-es="Derecho hereditario y transferible bajo aprobación unánime del Comité de Admisión." data-en="Hereditary and transferable right subject to unanimous approval by the Admissions Committee." data-ru="Наследственное и передаваемое право при условии единогласного одобрения Комитета по приему." data-zh="经录取委员会一致批准后可继承及转让的权利。">
+                    Derecho hereditario y transferible bajo aprobación unánime del Comité de Admisión.
                 </p>
             </div>
 
-            <div class="price-block">
-                <h3 class="block-title" data-es="Derecho Fundacional de Villa" data-en="Foundational Villa Right" data-ru="Право на виллу" data-zh="创始别墅权">Derecho Fundacional de Villa</h3>
-                <div class="investment-grid">
-                    <div class="invest-item">
-                        <strong style="font-size: 2.2em;">25 MM</strong>
-                        <span data-es="Valor en planos (USD)" data-en="Off-plan Value (USD)" data-ru="Стоимость на этапе проектирования (USD)" data-zh="图纸阶段价值 (USD)">Valor en planos (USD)</span>
-                    </div>
-                    <div class="invest-item">
-                        <strong>45</strong>
-                        <span data-es="Días de uso anual" data-en="Days of annual use" data-ru="Дней использования в год" data-zh="年使用天数">Días de uso anual</span>
-                    </div>
-                    <div class="invest-item">
-                        <strong>4.5%</strong>
-                        <span data-es="Rentabilidad Anual" data-en="Annual Yield" data-ru="Годовая доходность" data-zh="年收益率">Rentabilidad Anual</span>
-                    </div>
-                </div>
-                <p class="block-desc" style="font-style: italic;" data-es="Adquisición en planos. Proyección de plusvalía inmediata asegurada por el diseño de Denniston (J.M. Gathy) y la gestión exclusiva de Aman Resorts. El valor exacto y términos de confidencialidad se revelarán únicamente a los 500 pre-seleccionados que superen el proceso de Compliance." data-en="Off-plan acquisition. Immediate appreciation projection secured by the design of Denniston (J.M. Gathy) and the exclusive management of Aman Resorts. The exact value and confidentiality terms will be revealed solely to the 500 pre-selected candidates who pass the Compliance process." data-ru="Приобретение на этапе проектирования. Прогноз немедленного роста стоимости обеспечен дизайном Denniston (Дж.М. Гати) и эксклюзивным управлением Aman Resorts. Точная стоимость и условия конфиденциальности будут раскрыты только 500 предварительно отобранным кандидатам, прошедшим процедуру Compliance." data-zh="图纸阶段收购。由Denniston (J.M. Gathy)的设计和安缦酒店的独家管理确保的即时增值预期。确切的收购价值和保密条款将仅向通过合规流程的500名初选候选人披露。">
-                    Adquisición en planos. Proyección de plusvalía inmediata asegurada por el diseño de Denniston (J.M. Gathy) y la gestión exclusiva de Aman Resorts. El valor exacto y términos de confidencialidad se revelarán únicamente a los 500 pre-seleccionados que superen el proceso de Compliance.
-                </p>
+            <div class="membership-links">
+                <a href="#" class="membership-link" data-es="Concepto de Membresía" data-en="Membership Concept" data-ru="Концепция членства" data-zh="会籍概念">Concepto de Membresía</a>
+                <a href="#" class="membership-link" data-es="Dossier Confidencial" data-en="Confidential Dossier" data-ru="Конфиденциальное досье" data-zh="机密档案">Dossier Confidencial</a>
             </div>
         </div>
 
     </div>
 
-    <!-- Call to Action Final -->
+    <!-- CTA Final -->
     <div class="final-cta">
-        <h2 class="section-title" data-es="El Portal del Santuario" data-en="The Sanctuary Portal" data-ru="Портал Святилища" data-zh="圣殿门户">El Portal del Santuario</h2>
-        <div class="divider"></div>
-        <p class="intro-text" data-es="Para aquellos que buscan profundizar en el absoluto silencio y la excelencia de La Porcada, les invitamos a acceder a nuestro portal exclusivo." data-en="For those seeking to delve deeper into the absolute silence and excellence of La Porcada, we invite you to access our exclusive portal." data-ru="Для тех, кто стремится глубже погрузиться в абсолютную тишину и превосходство Ла Поркада, мы приглашаем вас войти в наш эксклюзивный портал." data-zh="对于那些寻求深入了解拉波尔卡达绝对寂静与卓越的人，我们邀请您访问我们的专属门户。">
-            Para aquellos que buscan profundizar en el absoluto silencio y la excelencia de La Porcada, les invitamos a acceder a nuestro portal exclusivo.
-        </p>
-        <a href="https://porcada-sactuary-web.netlify.app/" target="_blank" class="cta-button" data-es="Entrar al Santuario" data-en="Enter the Sanctuary" data-ru="Войти в Святилище" data-zh="进入圣殿">Entrar al Santuario</a>
+        <h2 class="section-title" data-es="Solicitar Audiencia Privada" data-en="Request Private Audience" data-ru="Запросить частную аудиенцию" data-zh="申请私人会晤">Solicitar Audiencia Privada</h2>
+        <p class="section-subtitle" data-es="El acceso está estrictamente limitado a invitados verificados." data-en="Access is strictly limited to verified invitees." data-ru="Доступ строго ограничен проверенными приглашенными лицами." data-zh="仅限受邀验证嘉宾访问。">El acceso está estrictamente limitado a invitados verificados.</p>
+        <a href="mailto:admissions@ecoresortlaporcada.com" class="cta-button" data-es="Iniciar Protocolo de Admisión" data-en="Initiate Admissions Protocol" data-ru="Начать протокол приема" data-zh="启动入会协议">Iniciar Protocolo de Admisión</a>
     </div>
 
-    <!-- Recursos Confidenciales -->
+    <!-- Recursos -->
     <div class="resources-section">
-        <p class="resources-title" data-es="Recursos Confidenciales" data-en="Confidential Resources" data-ru="Конфиденциальные ресурсы" data-zh="机密资源">Recursos Confidenciales</p>
+        <p class="resources-title" data-es="Documentación Institucional" data-en="Institutional Documentation" data-ru="Институциональная документация" data-zh="机构文件">Documentación Institucional</p>
         <div class="resources-links">
-            <a href="https://cltporcadanew.netlify.app/" target="_blank" data-es="Datos Técnicos y Financieros" data-en="Technical & Financial Data" data-ru="Технические и финансовые данные" data-zh="技术与财务数据">Datos Técnicos y Financieros</a>
-            <span class="link-divider">·</span>
-            <!-- Enlace al área de Desarrollo -->
-            <a href="https://desarrolloporcada.netlify.app/" target="_blank" data-es="Desarrollo y Ejecución del Proyecto" data-en="Project Development & Execution" data-ru="Разработка и реализация проекта" data-zh="项目开发与执行">Desarrollo y Ejecución del Proyecto</a>
-            <span class="link-divider">·</span>
-            <!-- Enlace: Análisis de Mercado y Competencia -->
-            <a href="https://competenciainternacional.netlify.app/" target="_blank" data-es="Análisis de Mercado y Competencia" data-en="Market & Competition Analysis" data-ru="Анализ рынка и конкурентов" data-zh="市场与竞争分析">Análisis de Mercado y Competencia</a>
+            <a href="#" data-es="Sostenibilidad y Regeneración" data-en="Sustainability & Regeneration" data-ru="Устойчивое развитие и регенерация" data-zh="可持续发展与生态再生">Sostenibilidad y Regeneración</a>
+            <span class="link-divider">|</span>
+            <a href="#" data-es="Protocolo de Seguridad y Privacidad" data-en="Security & Privacy Protocol" data-ru="Протокол безопасности и конфиденциальности" data-zh="安全与隐私协议">Protocolo de Seguridad y Privacidad</a>
+            <span class="link-divider">|</span>
+            <a href="#" data-es="Takyma Investment Pioneer" data-en="Takyma Investment Pioneer" data-ru="Takyma Investment Pioneer" data-zh="Takyma Investment Pioneer">Takyma Investment Pioneer</a>
         </div>
     </div>
 
     <!-- Footer -->
     <footer>
-        <img src="images/logo.png" alt="Takyma Investment Pioneer" class="footer-logo">
-        <p data-es="Privacidad Absoluta · Lujo Sostenible · Aman Resorts" data-en="Absolute Privacy · Sustainable Luxury · Aman Resorts" data-ru="Абсолютная конфиденциальность · Устойчивая роскошь · Aman Resorts" data-zh="绝对隐私 · 可持续奢华 · 安缦酒店">Privacidad Absoluta · Lujo Sostenible · Aman Resorts</p>
-        <p class="footer-copy">Copyright 2026 Ecoresort La Porcada by Takyma Investment Pioneer</p>
+        <img src="images/ecoresort.png" alt="Ecoresort La Porcada" class="footer-logo">
+        <p data-es="EL MAR A LAGO DEL SIGLO XXI · LA PORCADA" data-en="THE 21ST CENTURY MAR-A-LAGO · LA PORCADA" data-ru="МАР-А-ЛАГО XXI ВЕКА · ЛА ПОРКАДА" data-zh="21世纪的海湖庄园 · 拉波尔卡达">EL MAR A LAGO DEL SIGLO XXI · LA PORCADA</p>
+        <p class="footer-copy">© 2026 Takyma Investment Pioneer. All Rights Reserved.</p>
     </footer>
 
     <script>
-        // Referencia al hilo musical
-        const bgMusic = document.getElementById('bgMusic');
-        const musicControl = document.getElementById('music-control');
-        let musicStarted = false;
-
-        // Función para iniciar el hilo musical (llamada tras el acceso válido)
-        function startBackgroundMusic() {
-            if (musicStarted) return;
-            musicStarted = true;
-            bgMusic.volume = 0.45;
-            const playPromise = bgMusic.play();
-            if (playPromise !== undefined) {
-                playPromise.then(() => {
-                    musicControl.classList.remove('muted');
-                    musicControl.classList.add('visible');
-                }).catch(() => {
-                    // Si el navegador bloquea el autoplay, mostramos el control
-                    // para que el usuario pueda iniciar manualmente
-                    musicControl.classList.add('visible');
-                    musicControl.classList.add('muted');
-                });
-            }
-        }
-
-        // Activar/desactivar el hilo musical
-        function toggleMusic() {
-            if (bgMusic.paused) {
-                bgMusic.play().then(() => {
-                    musicControl.classList.remove('muted');
-                }).catch(() => {
-                    // Reproducción bloqueada
-                });
-            } else {
-                bgMusic.pause();
-                musicControl.classList.add('muted');
-            }
-        }
-
+        // Validación de clave de acceso VIP
         function checkPassword() {
-            const password = document.getElementById('passwordInput').value;
+            const input = document.getElementById('passwordInput').value.trim();
+            const errorMsg = document.getElementById('errorMessage');
             const gate = document.getElementById('access-gate');
-            const error = document.getElementById('errorMessage');
-            const activeLang = document.querySelector('.gate-lang .lang-btn.active')?.getAttribute('onclick').match(/'([^']+)'/)[1] || 'es';
+            const musicBtn = document.getElementById('music-control');
 
-            if (password === 'TAKYMA2026') {
+            if (input.length > 0) {
                 gate.style.opacity = '0';
                 setTimeout(() => {
                     gate.style.display = 'none';
+                    musicBtn.classList.add('visible');
                 }, 800);
-                // Iniciar el hilo musical tras el acceso válido
-                startBackgroundMusic();
             } else {
-                if (activeLang === 'en') error.textContent = 'Incorrect access key. Access denied.';
-                else if (activeLang === 'ru') error.textContent = 'Неверный ключ доступа. В доступе отказано.';
-                else if (activeLang === 'zh') error.textContent = '访问密钥错误。访问被拒绝。';
-                else error.textContent = 'Clave de acceso incorrecta. Acceso denegado.';
-                
-                document.getElementById('passwordInput').value = '';
+                errorMsg.textContent = 'Clave inválida / Invalid Key';
             }
         }
 
@@ -804,26 +820,41 @@
             }
         }
 
+        // Control de Hilo Musical
+        function toggleMusic() {
+            const audio = document.getElementById('bgMusic');
+            const btn = document.getElementById('music-control');
+
+            if (audio.paused) {
+                audio.play().then(() => {
+                    btn.classList.remove('muted');
+                }).catch(() => {});
+            } else {
+                audio.pause();
+                btn.classList.add('muted');
+            }
+        }
+
+        // Cambio de idioma multilingüe (ES / EN / RU / ZH)
         function changeLanguage(lang, event) {
-            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
-            event.target.classList.add('active');
-            
-            const allLangBtns = document.querySelectorAll('.lang-btn');
-            allLangBtns.forEach(btn => {
-                if (btn.getAttribute('onclick').includes(`'${lang}'`)) {
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.textContent.toLowerCase() === lang) {
                     btn.classList.add('active');
                 }
             });
 
-            document.querySelectorAll('[data-' + lang + ']').forEach(element => {
-                if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
-                    element.placeholder = element.getAttribute('data-' + lang);
+            document.querySelectorAll('[data-' + lang + ']').forEach(el => {
+                const translation = el.getAttribute('data-' + lang);
+                if (el.tagName === 'INPUT') {
+                    el.placeholder = translation;
                 } else {
-                    element.textContent = element.getAttribute('data-' + lang);
+                    el.textContent = translation;
                 }
             });
         }
     </script>
+
 </body>
 </html>
 
